@@ -4,10 +4,10 @@ public class Main {
         student std1 = new student();
        // Scanner scanner = new Scanner (System.in);
 
-        System.out.print(std1g.name);
-        System.out.print(std1.ID);
-        System.out.print(std1.email);
-       std1.getAdmin();
+        System.out.println(std1.name);
+        System.out.println(std1.ID);
+        System.out.println(std1.email);
+        std1.getAdmin();
     }
     
 }
