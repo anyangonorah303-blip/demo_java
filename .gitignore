@@ -1,0 +1,10 @@
+.vscode.
+hello.java
+bin\
+*.class
+/*
+!/src/
+/src/*
+!/src/Main.java
+!/src/student.java
+!.gitignore
