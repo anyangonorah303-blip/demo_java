@@ -1,0 +1,12 @@
+# Compiled output
+bin/
+out/
+*.class
+
+# VS Code settingss
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+src/classes_object/
